@@ -3,6 +3,8 @@
 Rishabh Rawat · rawa0033  
 MTM6407 — Contact Book
 
+[Open the contact book](https://rawa0033.github.io/mtm6407-contact-book-rawa0033/#/)
+
 A contact book built with Vue 3, Vue Router 4, and Vite. Contacts are sorted by last name and saved in local storage.
 
 You can search by first or last name, view a contact, add someone new, edit their information, and delete a contact. There are also groups and favourites.
